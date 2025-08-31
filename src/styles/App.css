@@ -1,0 +1,24 @@
+/* Global/Root */
+:root { --bg: #f6fbff; --card: #fff; --accent: #6b5cff; --shadow: rgba(0,0,0,0.08); }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background: linear-gradient(135deg,#e6f0ff,#fff8fb); color: #111; }
+
+/* App layout */
+.app-root { max-width: 960px; margin: 32px auto; padding: 20px; text-align: center; }
+header h1 { margin: 0 0 6px 0; font-size: 32px; }
+header p { margin: 0 0 18px 0; color: #444; }
+
+/* Controls */
+.controls { display:flex; gap: 16px; justify-content:center; align-items:center; margin-bottom: 18px; }
+.reset-btn { padding: 8px 12px; border-radius: 8px; border: none; background: var(--accent); color: white; cursor: pointer; }
+
+/* Board */
+.board { display:grid; grid-template-columns: repeat(4, 120px); gap: 12px; justify-content:center; }
+
+/* Card style */
+.card { width: 120px; height: 140px; border-radius: 10px; background: var(--card); display:flex; align-items:center; justify-content:center; font-size: 44px; box-shadow: 0 6px 14px var(--shadow); cursor: pointer; user-select: none; transition: transform .15s, box-shadow .15s; }
+.card:active { transform: translateY(2px); }
+.card.matched { outline: 4px solid rgba(34,197,94,0.12); transform: scale(1.03); cursor: default; }
+
+/* Small footer */
+footer { margin-top: 24px; color: #666; font-size: 13px; }
